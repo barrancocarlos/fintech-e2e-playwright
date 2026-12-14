@@ -1,0 +1,24 @@
+{
+  "name": "playwright-crypto-exchange",
+  "version": "1.0.0",
+  "description": "Playwright automated testing suite for cryptocurrency exchange application",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:personal": "playwright test --project=dev-personal",
+    "test:business": "playwright test --project=dev-business",
+    "test:linked": "playwright test --project=dev-linked",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "otpauth": "^9.4.1"
+  }
+}
